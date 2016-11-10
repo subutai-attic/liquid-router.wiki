@@ -10,7 +10,7 @@ The controller can be separated to control and user plane. It has two AXI ports 
 ###Features
 The eMMC/SD card host controller provides following features:
 - 1/4/8-bit eMMC/SD SDR50 mode (does not support SPI mode)
-- 8-bit eMMC DDR50 mode (does not support SPI mode)
+- 8-bit eMMC DDR50 mode
 - Compliant to ARM® AMBA® AXI4
 - ADMA engine for data transfers
 - Interrupt generation on completion of data and command transactions
