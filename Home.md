@@ -1,4 +1,10 @@
+###Introduction
+The Subutai Liquid Router is an adaptive Wifi Router and IoT Gateway device for homes, small and branch offices. In addition to using it like any other Wifi Router, it comes preinstalled with Subutai Social tuned and hardware accelerated. It's a ready to use plug and play Subutai Social appliance to power up and connect your computers and devices in minutes. Like the Subutai Social software, the hardware router can also be registered with the Hub to start sharing resources immediately.
+
 ###Content:
   1. Liquid router board design
   2. [SD/eMMC Host Controller](https://github.com/subutai-io/liquid-router/wiki/AXI-Host-Controller-for-Embedded-Multi-Media-Card)
   3. [HW RAID 0](https://github.com/subutai-io/liquid-router/wiki/HW-RAID-0)
+
+
+For more information about this project, please visit: https://optimal-dynamics.com/liquid-router.html
