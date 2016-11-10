@@ -15,7 +15,7 @@ The eMMC/SD card host controller provides following features:
 - ADMA engine for data transfers
 - Interrupt generation on completion of data and command transactions
 - Configurable data transfer block size
-
+- Compatible with Arasan SDHC driver
 
 ###Content:
   1. [Control register map](https://github.com/subutai-io/liquid-router/wiki/Control-register-map)
