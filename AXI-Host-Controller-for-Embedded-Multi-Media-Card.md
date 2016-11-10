@@ -8,8 +8,8 @@ The controller can be separated to control and user plane. It has two AXI ports 
 ![img_1](https://cloud.githubusercontent.com/assets/10692937/17367926/d20e1862-59b3-11e6-9ad5-a097cf89128a.png)
 
 ###Content:
-  1. [Control register map](https://github.com/subutai-io/pars/wiki/Control-register-map)
-  2. [Advanced DMA](https://github.com/subutai-io/pars/wiki/Advanced-DMA)
-  3. [Auto CMD23 feature](https://github.com/subutai-io/pars/wiki/Auto-CMD23-feature)
-  4. [Reference list](https://github.com/subutai-io/pars/wiki/Reference-list)
-  5. [Performance tests](https://github.com/subutai-io/pars/wiki/Performance)
+  1. [Control register map](https://github.com/subutai-io/liquid-router/wiki/Control-register-map)
+  2. [Advanced DMA](https://github.com/subutai-io/liquid-router/wiki/Advanced-DMA)
+  3. [Auto CMD23 feature](https://github.com/subutai-io/liquid-router/wiki/Auto-CMD23-feature)
+  4. [Reference list](https://github.com/subutai-io/liquid-router/wiki/Reference-list)
+  5. [Performance tests](https://github.com/subutai-io/liquid-router/wiki/Performance)
