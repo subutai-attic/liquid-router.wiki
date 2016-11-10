@@ -8,14 +8,13 @@ The controller can be separated to control and user plane. It has two AXI ports 
 ![img_1](https://cloud.githubusercontent.com/assets/10692937/17367926/d20e1862-59b3-11e6-9ad5-a097cf89128a.png)
 
 ###Features
-The MMC/SD card controller provides following features:
-- 1- or 4-bit MMC/SD mode (does not support SPI mode),
-- 32-bit Wishbone interface,
-- DMA engine for data transfers,
-- Interrupt generation on completion of data and command transactions,
-- Configurable data transfer block size,
-- Support for any command code (including multiple data block tranfser),
-- Support for R1, R1b, R2(136-bit), R3, R6 and R7 responses.
+The eMMC/SD card host controller provides following features:
+- 1/4/8-bit eMMC/SD SDR50 mode (does not support SPI mode)
+- 8-bit eMMC DDR50 mode (does not support SPI mode)
+- Compliant to ARM® AMBA® AXI4
+- ADMA engine for data transfers
+- Interrupt generation on completion of data and command transactions
+- Configurable data transfer block size
 
 
 ###Content:
