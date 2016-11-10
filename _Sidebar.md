@@ -1,5 +1,5 @@
-[Pars Board](https://github.com/subutai-io/pars/wiki)
-  1. Pars board design
+[Liquid router board](https://github.com/subutai-io/pars/wiki)
+  1. Liquid router board design
   2. Element layouts
   3. [AXI Host Controller for eMMC](https://github.com/subutai-io/pars/wiki/AXI-Host-Controller-for-Embedded-Multi-Media-Card)
     * [Control register map](https://github.com/subutai-io/pars/wiki/Control-register-map)
