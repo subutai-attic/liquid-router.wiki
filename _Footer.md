@@ -1,1 +1,1 @@
-eMMC Host Controller ver 3.0
+eMMC Host Controller ver 4.41
