@@ -40,3 +40,4 @@
       * [Feature implementation](https://github.com/subutai-io/liquid-router/wiki/Auto-CMD23-feature#feature-implementation)
     * [Reference list](https://github.com/subutai-io/liquid-router/wiki/Reference-list)
     * [Performance tests](https://github.com/subutai-io/liquid-router/wiki/Performance)
+  3. [HW RAID 0](https://github.com/subutai-io/liquid-router/wiki/HW-RAID-0)
