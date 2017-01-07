@@ -6,7 +6,7 @@ The Liquid Router Project is handled by [Optimal Dynamics](https://optimal-dynam
 
 The Liquid Router is an Artix 7 50T based device which has Layer 2 controlled 5 port Ethernet Switch interface, a 802.11n Wi-fi + Bluetooth 4.0 interface and has 12 eMMC 5.0 devices interfaces.
 
-
+![](https://i.imgsafe.org/11e032c8b6.png)
 
 It can also be stacked up with the powerful open hardware project product [Parallella](https://www.parallella.org/) with its 4 backside connectors. 
 
