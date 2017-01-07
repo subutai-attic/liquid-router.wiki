@@ -6,10 +6,14 @@ The Liquid Router Project is handled by [Optimal Dynamics](https://optimal-dynam
 
 The Liquid Router is an Artix 7 50T based device which has Layer 2 controlled 5 port Ethernet Switch interface, a 802.11n Wi-fi + Bluetooth 4.0 interface and has 12 eMMC 5.0 devices interfaces.
 
+
+
 It can also be stacked up with the powerful open hardware project product [Parallella](https://www.parallella.org/) with its 4 backside connectors. 
 
+![](https://i.imgsafe.org/11e0447445.png)
 The Parallella doesn't have a JTAG interface as default and one can use LR's Parallella JTAG port which is P5 connector of LR. The P17 connector of LR is for the JTAG interface of Artix 7 50T of Liquid Router.
 
+![](https://i.imgsafe.org/11e0573f1d.png)
 The board is intended to be used with the [Subutai Social Platform](https://subutai.io/) which is explained [here](https://optimal-dynamics.com/how-it-works-together.html).
 
 This device doesn't only enhances the capabilities of the Parallella board with the addition of radio, switch and the storage interfaces, but also it can be used as a cryptographic storage and transaction applications as a hardware accelerator.
