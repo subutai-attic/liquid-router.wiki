@@ -1,5 +1,5 @@
-
-  1. [Liquid router board](https://github.com/subutai-io/liquid-router/wiki)
+[Liquid router board](https://github.com/subutai-io/liquid-router/wiki)
+  1. Liquid Router Board Design
   2. [SD/eMMC Host Controller](https://github.com/subutai-io/liquid-router/wiki/AXI-Host-Controller-for-Embedded-Multi-Media-Card)
     * [Control register map](https://github.com/subutai-io/liquid-router/wiki/Control-register-map)
       * [Summarise control register set](https://github.com/subutai-io/liquid-router/wiki/Control-register-map#summarise-control-register-set-used-in-rtl-design)
