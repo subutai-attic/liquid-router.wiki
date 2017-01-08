@@ -32,7 +32,7 @@ With the onboard 5 port Ethernet Switch, one can use the Artix FPGA to make a ha
 
 The WIFI and BT 4.0 interface allows the user to easily adopt the system to an iot platform in a hardware accelerated sensor analytics application.
 
-The power of Parallella with the fluid dynamics and easy to adopt/security oriented architecture of Liquid Router will make us pleased to show our application videos and outputs to all technology enthusiasts in our blog which we wll anounce very shortly.
+The power of Parallella with the fluid dynamics and easy to adopt/security oriented architecture of Liquid Router will make us pleased to show our application videos and outputs to all technology enthusiasts in our blog which we will anounce very shortly.
 
 Sunshine,
 
