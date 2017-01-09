@@ -24,16 +24,14 @@ The eMMC 5.0 devices used with the Liquid Router are available [here](http://www
 
 The eMMC 5.0 host controller ip core designs are available as an [open source project](https://github.com/subutai-io/pars/tree/master/FPGA/eMMC_HC_v1.0) too.
 
-The team has tested these ip cores with the devices and measured a read speed of around 60 MB/s per eMMC module. Using Linux SW raid and a bandwidth stripped RAID configuration exhibited 100MB/s with 2 emmc devices. The team is also working on a hardware RAID controller ip core [here](https://github.com/subutai-io/pars/tree/master/FPGA/eMMC_RAID0_Controller).
+The team has tested these ip cores with the devices and measured a read speed of around 60 MB/s per eMMC module. Using Linux SW RAID, a stripped configuration exhibited 100MB/s with 2 emmc devices. The team is also working on a hardware RAID controller ip core [here](https://github.com/subutai-io/pars/tree/master/FPGA/eMMC_RAID0_Controller).
 
-With a TPM added to the board, secure boot will be enabled. This additionally some security functions will be implemented in Artix 7 50T to make this engine a hardware security module in near future.
+With a TPM added to the board, secure boot will be enabled to host a network HSM on the device. Additional security functions will be implemented in Artix 7 50T to make it serve as a security device for the LAN in the near future.
 
-With the onboard 5 port Ethernet Switch, one can use the Artix FPGA to make a hardware accelerated data analytics application in real time.
+One can use the Artix FPGA to make a real-time hardware accelerated data fusion application for sensors. The WIFI and BT 4.0 interfaces allow the Liquid Router to connect to sensors. Additionally each eMMC interface can also serve as a peripheral bus interconnect: like CAN bus to connect the router directly via buses to devices. This is great for automotive and industrial sector use cases. Its high speed storage helps acquire while analyzing the data at faster than line rate speeds. 
 
-The WIFI and BT 4.0 interface allows the user to easily adopt the system to an iot platform in a hardware accelerated sensor analytics application.
-
-The power of Parallella with the fluid dynamics and easy to adopt/security oriented architecture of Liquid Router will make us pleased to show our application videos and outputs to all technology enthusiasts in our blog which we will anounce very shortly.
+The power of Parallella with the LR's fluidity to adapt to any IoT architecture make us very pleased to introduce it to the technology enthusiast community and industrial developers at large. We will keep making more announcement regularly to update the community on our progress.
 
 Sunshine,
 
-Optimal Dynamics Hardware Team
+Subutai Hardware Community
