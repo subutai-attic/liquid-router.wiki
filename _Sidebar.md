@@ -3,7 +3,7 @@
   2. [SD/eMMC Host Controller](https://github.com/subutai-io/liquid-router/wiki/AXI-Host-Controller-for-Embedded-Multi-Media-Card)
   3. [HW RAID 0](https://github.com/subutai-io/liquid-router/wiki/HW-RAID-0)
 
-## SD/eMMC Host Controller
+### SD/eMMC Host Controller
   * [Control register map](https://github.com/subutai-io/liquid-router/wiki/Control-register-map)
     * [Summarise control register set](https://github.com/subutai-io/liquid-router/wiki/Control-register-map#summarise-control-register-set-used-in-rtl-design)
     * [Configuration register type](https://github.com/subutai-io/liquid-router/wiki/Control-register-map#configuration-register-types)
