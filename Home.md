@@ -5,6 +5,7 @@ The Subutai Liquid Router is an adaptive Wifi Router, Ethernet Switch and IoT Ga
   1. [Liquid Router Board](https://github.com/subutai-io/liquid-router/wiki/Liquid-Router)
   2. [SD/eMMC Host Controller](https://github.com/subutai-io/liquid-router/wiki/AXI-Host-Controller-for-Embedded-Multi-Media-Card)
   3. [HW RAID 0](https://github.com/subutai-io/liquid-router/wiki/HW-RAID-0)
+  4. [Switch KS8995MA]
 
 
 For more information about this project, please visit: https://optimal-dynamics.com/liquid-router.html
