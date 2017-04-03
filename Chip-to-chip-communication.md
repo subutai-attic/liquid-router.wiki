@@ -1,6 +1,18 @@
 ## Introduction
 We have Parallella and Liquit Router board, so we need to communicate Zynq (on Parallella) and Artix (LR) chips through GPIO's in order to access EMMC cards( which are placed on LR and connected to Artix FPGA) from Parallella side.
 
+### Implementation
+Now as we see with 10 pins (5 LVDS) we couldn't make expected output/implementation. We can make simple design where we will transfer the signals of 1 eMMC controller (where it will be in SDR mode 4bit data bus and speed maybe just 10MB/s) which may not be needed in future, but this point will help us to see where we can go and how we can improve it.
+>Multiplexing rate 4:1
+>wires without LVDS: 1 wire SD_CLOCK + 1 wire RESET
+>1 lvds pair for output data
+>1 lvds pair for input data
+>2 lvds pair for TX/RX clock
+
+To improve this simple design we may consider 2 ways:
+1- We may require more LVDS
+2- We may use some compressing techniques or smthing like this, this require some research on it (this option not promissing effective solution)
+
 ### Phases of eMMC HC SerDes:
 1. Test sending 1 eMMC HC's signals in SDR 4 bit mode (between parallella & LR)
    * Needed to send command line and sd_clock
