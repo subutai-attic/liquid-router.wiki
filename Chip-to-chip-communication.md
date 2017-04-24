@@ -22,6 +22,7 @@ To improve this simple design we may consider 2 ways:
 - [x] Test simple loopback single line with Parallella (OSERDES/ISERDES) and LR(connect input&output with wire)
 - [x] Test simple loopback LVDS line with Parallella (PLL_base/OSERDES/ISERDES/OBUFDS/IBUFDS) and LR(connect input&output with IBUFDS/OBUFDS)
 - [x] Test loopback on LVDS line with Parallella (PLL_base/OSERDES/ISERDES/OBUFDS/IBUFDS) and LR(IBUFDS/PLL_base/ISERDES/OSERDES/OBUFDS)
+- [x] Test loopback for maximum speed on LVDS line with Parallella (PLL_base/OSERDES/ISERDES/OBUFDS/IBUFDS) and LR(IBUFDS/PLL_base/ISERDES/OSERDES/OBUFDS) -> 200Mhz in DDR mode with 8:1 serialization
 - [ ] Needed to send command line and sd_clock
 - [ ] Needed to send data line of HC
 - [ ] Test and debug cmd & dataline synchronization between the Parallella & LR's side of eMMC HC
