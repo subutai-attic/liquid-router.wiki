@@ -29,4 +29,6 @@ To improve this simple design we may consider 2 ways:
 - [ ] Put some identification mode where Artix board is present or not
 
 2. Know the limits of eMMC read/write performance, mining where we can minimize the eMMC HC signals
+- [x] Maximum high speed -> 320 MHz on DDR mode of ISERDES/OSERDES 8:1 serialization 
+- [ ] Needed to make some research how to synchronize the high speed with low speed (SerDes will work on high speed ~350Mhz and eMMC will work on 50Mhz), maybe using some FIFO's 
 3. Make better eMMC LVDS communication where will be decided gaining storage  space or performance
