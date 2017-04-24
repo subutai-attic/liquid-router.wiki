@@ -32,3 +32,5 @@ To improve this simple design we may consider 2 ways:
 - [x] Maximum high speed -> 320 MHz on DDR mode of ISERDES/OSERDES 8:1 serialization 
 - [ ] Needed to make some research how to synchronize the high speed with low speed (SerDes will work on high speed ~350Mhz and eMMC will work on 50Mhz), maybe using some FIFO's 
 3. Make better eMMC LVDS communication where will be decided gaining storage  space or performance
+4. In new design of LR increase the number of LVDS signals
+- [x] The number of LVDS pairs increased into 7 pairs, where it 's 14 single line
