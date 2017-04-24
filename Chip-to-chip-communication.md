@@ -25,7 +25,8 @@ To improve this simple design we may consider 2 ways:
 - [x] Test loopback for maximum speed on LVDS line with Parallella (PLL_base/OSERDES/ISERDES/OBUFDS/IBUFDS) and LR(IBUFDS/PLL_base/ISERDES/OSERDES/OBUFDS) -> working on 200Mhz in DDR mode with 8:1 serialization
 - [x] Needed to send command line and sd_clock of eMMC
 - [x] Needed to send data line of eMMC
-- [ ] Test and debug cmd & dataline synchronization between the Parallella & LR's side of eMMC HC
+- [ ] Test and debug CMD line synchronization between the Parallella & LR's side of eMMC HC
+- [ ] Test and debug Data line synchronization between the Parallella & LR's side of eMMC HC
 - [ ] Put some identification mode where Artix board is present or not
 
 2. Know the limits of eMMC read/write performance, mining where we can minimize the eMMC HC signals
