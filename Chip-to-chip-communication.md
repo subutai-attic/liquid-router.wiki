@@ -9,7 +9,7 @@ Now as we see with 10 pins (5 LVDS) we couldn't make expected output/implementat
 >1 lvds pair for input data
 >2 lvds pair for TX/RX clock
 
-To improve this simple design we may consider 2 ways:
+To improve this simple design we may consider 2 ways: 
 1- We may require more LVDS
 
 2- We may use some compressing techniques or smthing like this, this require some research on it (this option not promissing effective solution)
