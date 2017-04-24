@@ -18,11 +18,12 @@ To improve this simple design we may consider 2 ways:
 ### Phases of eMMC HC SerDes:
 1. Test sending 1 eMMC HC's signals in SDR 4 bit mode (between parallella & LR)
 
-  - [x] Needed to test simple loopback single line with Parallella (AXI GPIO) and LR(connect input&output with wire)
-  - [ ] Needed to send command line and sd_clock
-  - [ ] Needed to send data line of HC
-  - [ ] Test and debug cmd & dataline synchronization between the Parallella & LR's side of eMMC HC
-  - [ ] Put some identification mode where Artix board is present or not
+- [x] Test simple loopback single line with Parallella (AXI GPIO) and LR(connect input&output with wire)
+- [x] Test simple loopback single line with Parallella (AXI GPIO) and LR(connect input&output with wire)
+- [ ] Needed to send command line and sd_clock
+- [ ] Needed to send data line of HC
+- [ ] Test and debug cmd & dataline synchronization between the Parallella & LR's side of eMMC HC
+- [ ] Put some identification mode where Artix board is present or not
 
-2. Know the limits of eMMC read/write performance, mining where we can minimize the eMMC HC signals,
+2. Know the limits of eMMC read/write performance, mining where we can minimize the eMMC HC signals
 3. Make better eMMC LVDS communication where will be decided gaining storage  space or performance
