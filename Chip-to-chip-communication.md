@@ -19,7 +19,8 @@ To improve this simple design we may consider 2 ways:
 1. Test sending 1 eMMC HC's signals in SDR 4 bit mode (between parallella & LR)
 
 - [x] Test simple loopback single line with Parallella (AXI GPIO) and LR(connect input&output with wire)
-- [x] Test simple loopback single line with Parallella (AXI GPIO) and LR(connect input&output with wire)
+- [x] Test simple loopback single line with Parallella (OSERDES/ISERDES) and LR(connect input&output with wire)
+- [x] Test simple loopback LVDS line with Parallella (PLL_base/OSERDES/ISERDES/OBUFDS/IBUFDS) and LR(connect input&output with IBUFDS/OBUFDS)
 - [ ] Needed to send command line and sd_clock
 - [ ] Needed to send data line of HC
 - [ ] Test and debug cmd & dataline synchronization between the Parallella & LR's side of eMMC HC
