@@ -17,7 +17,7 @@ To improve this simple design we may consider 2 ways:
 
 ### Phases of eMMC HC SerDes:
 1. Test sending 1 eMMC HC's signals in SDR 4 bit mode (between parallella & LR)
-   [x]Needed to test simple loopback single line with Parallella (AXI GPIO) and LR(connect input&output with wire)
+   [x] Needed to test simple loopback single line with Parallella (AXI GPIO) and LR(connect input&output with wire)
    * Needed to send command line and sd_clock
    * Needed to send data line of HC
    * Test and debug cmd & dataline synchronization between the Parallella & LR's side of eMMC HC
