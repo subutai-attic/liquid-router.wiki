@@ -26,7 +26,7 @@ To improve this simple design we may consider 2 ways:
 - [x] Needed to send command line and sd_clock of eMMC
 - [x] Needed to send data line of eMMC
 - [ ] Test and debug CMD line synchronization between the Parallella & LR's side of eMMC HC
-      - [ ] clock and CMD line signals sync
+* - [ ] clock and CMD line signals sync
 - [ ] Test and debug Data line synchronization between the Parallella & LR's side of eMMC HC
 - [ ] Put some identification mode where Artix board is present or not
 
