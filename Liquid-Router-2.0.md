@@ -19,4 +19,5 @@ The features are roughly:
 Details and images will be released very soon...
 
 Sunshine,
-Optimal Dynamics Hardware Team
+
+Subutai Hardware Community
