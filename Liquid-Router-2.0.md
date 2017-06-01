@@ -16,4 +16,7 @@ The features are roughly:
 - Arduino Uno R3 compatible extension connector   
 - 5x PMOD extension connectors
 
-  
+Details and images will be released very soon...
+
+Sunshine,
+Optimal Dynamics Hardware Team
