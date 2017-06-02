@@ -29,7 +29,9 @@ To improve this simple design we may consider 2 ways:
 * - [x] SD clock and CMD line signals sync
 * - [x] ISERDES/OSERDES & CMD line output sync
 * - [x] eMMC connection pins signals test (Voltage, shortcut, etc)
-- [ ] Test and debug Data line synchronization between the Parallella & LR's side of eMMC HC
+* - [x] eMMC in CMD layer implemented delay controller between the Output & Input
+- [x] Test and debug Data line synchronization between the Parallella & LR's side of eMMC HC
+* - [x] eMMC in Data layer implemented delay controller between the Output & Input, for token response
 - [ ] Put some identification mode where Artix board is present or not
 
 2. Know the limits of eMMC read/write performance, mining where we can minimize the eMMC HC signals
@@ -37,4 +39,4 @@ To improve this simple design we may consider 2 ways:
 - [ ] Needed to make some research how to synchronize the high speed with low speed (SerDes will work on high speed ~350Mhz and eMMC will work on 50Mhz), maybe using some FIFO's 
 3. Make better eMMC LVDS communication where will be decided gaining storage  space or performance
 4. In new design of LR increase the number of LVDS signals
-- [x] The number of LVDS pairs increased into 7 pairs, where it 's 14 single line
+- [ ] The number of LVDS pairs increased into 7 pairs, where it 's 14 single line
