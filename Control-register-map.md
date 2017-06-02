@@ -1,4 +1,4 @@
-##Summarise control register set used in RTL design.
+## Summarise control register set used in RTL design.
 Table below doesn't list all the control registers that are specified in SD specification. It contains registers are used by controller. The controller hasn't registers related to the features that are not implemented in current version. For example: *Buffer Data Port*, *SDMA System Address* registers which are not used cause they related to previous controller version or such as *Maximum Current Capabilities* and *Shared Bus Control* registers which are related to features hasn't been implemented in current version. These registers are not considered here but they have reserved in RTL design for the future use.  
 
 >***Note***: The page is focused on a basic information concerning registers and their fields. The information is combined from the SD and eMMC standard specifications. Some descriptions have been reduced since there is no necessary to duplicate whole content of specifications. If you need more specific and extended information of certain register you may found it in documents listed in [reference](https://github.com/subutai-io/pars/wiki/Reference-list).  
@@ -32,7 +32,7 @@ Table below doesn't list all the control registers that are specified in SD spec
 |[ADMA System Address](https://github.com/subutai-io/pars/wiki/Control-register-map#adma-system-address-register-offset-058h-rw)|0x58|32|sd_emmc_controller_S00_AXI\ slv_reg22|
 |[Host Control version](https://github.com/subutai-io/pars/wiki/Control-register-map#host-controller-version-register-offset-0feh-hwinit)|0xfe|16|sd_emmc_controller_S00_AXI\ reg_data_out|
 
-##Configuration register types
+## Configuration register types
 Configuration register fields are assigned one of the attributes described below:
 
 Register Attribute|Description
@@ -46,11 +46,11 @@ HwInit| Hardware Initialised: Register bits are initialised by firmware or hardw
 Rswd| Reserved. These bits are initialized to zero, and writes to them are ignored.
 WO| Write-only register. It is not physically implemented register. Rather, it is an address at which registers can be written.|
 
-##Detailed register description
-###Argument 2 Register (Offset 000h), [RW]
+## Detailed register description
+### Argument 2 Register (Offset 000h), [RW]
 This register is used with the [Auto CMD23](https://github.com/subutai-io/pars/wiki/Auto-CMD23-feature) to set a 32-bit block count value to the argument of the CMD23 while executing Auto CMD23. If Auto CMD23 is used with ADMA, the full 32-bit block count value can be used. If Auto CMD23 is used without ADMA, the available block count value is limited by the _Block Count_ register. 65535 blocks is the maximum value in this case.
 ***
-###Block Size Register (Offset 004h)
+### Block Size Register (Offset 004h)
 This register is used to configure the number of bytes in a data block.  
 
 |`D15`| `D14` ----- `D12`|`D11` ----- `D00`|
@@ -71,7 +71,7 @@ This register is used to configure the number of bytes in a data block.
 0001h|1 Bytes
 0000h|No data transfer
 ***
-###Block Count Register (Offset 006h), [RW]
+### Block Count Register (Offset 006h), [RW]
 This register is used to configure the number of data blocks.  
 This register is enabled when **Block Count Enable** in the _Transfer Mode_ register is set to 1 and is valid only for multiple block transfers. The Host Driver shall set this register to a value between 1 and the maximum block count. The Host Controller decrements the block count after each block transfer and stops when the count reaches zero. Setting the block count to 0 results in no data blocks is transferred.
 
@@ -82,7 +82,7 @@ FFFFh|65535 Blocks
 0001h|1 Bytes
 0000h|Stop count
 ***
-###Argument 1 Register (Offset 008h), [RW]
+### Argument 1 Register (Offset 008h), [RW]
 This register contains the SD/eMMC Command Argument.  
 *Command Argument 1*. The command argument is specified as bits 39-8 of Command-Format in the Physical Layer Specification.
 
@@ -94,7 +94,7 @@ Value|"0"|"1"|x|x|x|"1"
 
 All commands have a fixed code length of 48 bits. A command always starts with a start bit (always ‘0’), followed by the bit indicating the direction of transmission (host = ‘1’). The next 6 bits indicate the index of the command, this value being interpreted as a binary coded number (between 0 and 63). Some commands need an argument (e.g., an address), that is coded by 32 bits. A value denoted by ‘x’ indicates this variable is dependent on the command. All commands are protected by a CRC. Every command codeword is terminated by the end bit (always ‘1’).
 ***
-###Transfer Mode Register (Offset 00Ch)
+### Transfer Mode Register (Offset 00Ch)
 This register is used to control the operation of data transfers. The Host Driver shall set this register before issuing a command which transfers data (Refer to **Data Present Select** in the _Command_ register), or before issuing a Resume command. The Host Driver shall save the value of this register when the data transfer is suspended (as a result of a Suspend command) and restore it before issuing a Resume command. To prevent data loss, the Host controller shall implement write protection for this register during data transactions. Writes to this register shall be ignored when the **Command Inhibit (DAT)** in the _Present State_ register is 1.
 
 |`D15`-----`D06`|`D05`|`D04`|`D03` ----- `D02`|`D01`|`D00`|
@@ -135,7 +135,7 @@ This register is used to control the operation of data transfers. The Host Drive
 ---|---|
 0|No data transfer or Non DMA data transfer
 ***
-###Command Register (Offset 00Eh)
+### ommand Register (Offset 00Eh)
 The Host Driver shall check the **Command Inhibit (DAT)** bit and **Command Inhibit (CMD)** bit in the _Present State_ register before writing to this register. Writing to the upper byte of this register triggers SD command generation. The Host Driver has the responsibility to write this register because the Host Controller does not protect for writing when **Command Inhibit (CMD)** is set.
 
 `D15`-`D14`|`D13`-----`D08`|`D07`-`D06`|`D05`|`D04`|`D03`|`D02`|`D01`-`D00`
@@ -177,7 +177,7 @@ the ***DAT*** line. It is set to 0 for the following:
 10|Response Length 48
 11|Response Length 48 check Busy after response
 ***
-###Response Register (Offset 010h), [ROC]
+### Response Register (Offset 010h), [ROC]
 This register is used to store responses from memory cards.
 
 Offset 010h|`D31`-----`D00`|
@@ -190,7 +190,7 @@ Offset 018h|`D31`-----`D00`|
 Offset 01Ch|`D31`-----`D00`|
 ||Command Response 96-127|
 ***
-###Present State Register (Offset 024h)
+### Present State Register (Offset 024h)
 The Host Driver can get status of the Host Controller from this 32-bit read only register.  
 
 `D31`-----`D25`|`D24`|`D23`-----`D20`|`D19`|`D18`|`D17`|`D16`|`D15`-----`D12`|`D11`|`D10`|`D09`|`D08`|`D07`-----`D04`|`D03`|`D02`|`D01`|`D00`
@@ -241,7 +241,7 @@ The Host Driver can get status of the Host Controller from this 32-bit read only
 '1' - Can not issue command;  
 '0' - Can issue command using only ***CMD*** line;  
 ***
-###Host Control 1 Register (Offset 028h), [RW]
+### Host Control 1 Register (Offset 028h), [RW]
 
 `D07`|`D06`|`D05`|`D04`-`D03`|`D02`|`D01`|`D00`
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -279,7 +279,7 @@ Card Det. Sig. Sel.| Card Det. Test Lev.| Extended Data Trans. Width|DMA Sel.|Hi
 '1' - LED on;  
 '0' - LED off;  
 ***
-###Clock Control Register (Offset 02Ch)
+### Clock Control Register (Offset 02Ch)
 At the initialization of the Host Controller, the Host Driver shall set the **SDCLK Frequency Select** according to the *Capabilities* register.
 
 `D15`-----`D08`|`D07`-`D06`|`D05`|`D04`-`D03`|`D02`|`D01`|`D00`
@@ -350,7 +350,7 @@ Note: This is useful when using PLL for a clock oscillator that requires setup t
 '1' - Oscillate;  
 '0' - Stop;
 ***
-###Timeout Control Register (Offset 02Eh)
+### Timeout Control Register (Offset 02Eh)
 At the initialization of the Host Controller, the Host Driver shall set the **Data Timeout Counter Value**
 according to the _Capabilities_ register.
 
@@ -367,7 +367,7 @@ according to the _Capabilities_ register.
 0001b|TMCLK x 2 14
 0000b|TMCLK x 2 13
 ***
-###Software Reset Register (Offset 02Fh)
+### Software Reset Register (Offset 02Fh)
 A reset pulse is generated when writing 1 to each bit of this register. After completing the reset, the Host Controller shall clear each bit. Because it takes some time to complete software reset, the Host Driver shall confirm that these bits are 0.
 
 `D07`-----`D03`|`D02`|`D01`|`D00`
@@ -410,7 +410,7 @@ The following registers and bits are cleared by this bit:
 '1' - Reset;  
 '0' - Work;  
 ***
-###Normal Interrupt Status Register (Offset 030h)
+### Normal Interrupt Status Register (Offset 030h)
 The _Normal Interrupt Status Enable_ affects reads of this register, but _Normal Interrupt Signal Enable_ does not affect these reads. An interrupt is generated when the Normal Interrupt Signal Enable is enabled and at least one of the status bits is set to 1. Writing 1 to a bit of RW1C attribute clears it; writing 0 keeps the bit unchanged. Writing 1 to a bit of ROC attribute keeps the bit unchanged. More than one status can be cleared with a single register write. The **Card Interrupt** is cleared when the card stops asserting the interrupt; that is, when the Card Driver services the interrupt condition.  
 
 `D15`|`D14`-`D13`|`D12`|`D11`|`D10`|`D09`|`D08`|`D07`|`D06`|`D05`|`D04`|`D03`|`D02`|`D01`|`D00`
@@ -496,7 +496,7 @@ Don't Care|1|Response not received within 64 SDCLK cycles.
 '1' - Command execution is completed  
 '0' - Not complete  
 ***
-###Error Interrupt Status Register (Offset 032h)
+### Error Interrupt Status Register (Offset 032h)
 Signals defined in this register can be enabled by the _Error Interrupt Status Enable_ register, but not by the _Error Interrupt Signal Enable_ register. The interrupt is generated when the _Error Interrupt Signal Enable_ is enabled and at least one of the statuses is set to 1. Writing to 1 clears the bit and writing to 0 keeps the bit unchanged. More than one status can be cleared at the one register write.  
 
 `D15`-----`D12`|`D11`|`D10`|`D09`|`D08`|`D07`|`D06`|`D05`|`D04`|`D03`|`D02`|`D01`|`D00`
@@ -566,7 +566,7 @@ Command CRC Error|Command Timeout Error|Kinds of error
 1|1|CMD line conflict
 
 ***
-###Normal Interrupt Status Enable Register (Offset 034h), [RW]
+### Normal Interrupt Status Enable Register (Offset 034h), [RW]
 Setting to 1 enables Interrupt Status.  
 
 `D15`|`D14`-`D13`|`D12`|`D11`|`D10`|`D09`|`D08`|`D07`|`D06`|`D05`|`D04`|`D03`|`D02`|`D01`|`D00`
@@ -625,7 +625,7 @@ Setting to 1 enables Interrupt Status.
 '1' - Enabled;  
 '0' - Masked;  
 ***
-###Error Interrupt Status Enable Register (Offset 036h), [RW]
+### Error Interrupt Status Enable Register (Offset 036h), [RW]
 Setting to 1 enables Interrupt Status.  
 
 `D15`-----`D12`|`D11`|`D10`|`D09`|`D08`|`D07`|`D06`|`D05`|`D04`|`D03`|`D02`|`D01`|`D00`
@@ -680,7 +680,7 @@ Setting to 1 enables Interrupt Status.
 '1' - Enabled;  
 '0' - Masked;  
 ***
-###Normal Interrupt Signal Enable Register (Offset 038h), [RW]
+### Normal Interrupt Signal Enable Register (Offset 038h), [RW]
 This register is used to select which interrupt status is indicated to the Host System as the interrupt. These status bits all share the same1 bit interrupt line. Setting any of these bits to 1 enables interrupt generation.  
 
 `D15`|`D14`-`D13`|`D12`|`D11`|`D10`|`D09`|`D08`|`D07`|`D06`|`D05`|`D04`|`D03`|`D02`|`D01`|`D00`
@@ -740,7 +740,7 @@ This register is used to select which interrupt status is indicated to the Host 
 '0' - Masked;  
 
 ***
-###Error Interrupt Signal Enable Register (Offset 03Ah), [RW]
+### Error Interrupt Signal Enable Register (Offset 03Ah), [RW]
 This register is used to select which interrupt status is notified to the Host System as the interrupt. These
 status bits all share the same 1 bit interrupt line. Setting any of these bits to 1 enables interrupt generation.  
 
@@ -796,7 +796,7 @@ status bits all share the same 1 bit interrupt line. Setting any of these bits t
 '1' - Enabled;  
 '0' - Masked;  
 ***
-###Auto CMD Error Status Register (Offset 03Ch), [ROC]
+### Auto CMD Error Status Register (Offset 03Ch), [ROC]
 This register is used to indicate CMD12 response error of Auto CMD12 and CMD23 response error of Auto CMD23. The Host driver can determine what kind of Auto CMD12 / CMD23 errors occur by this register. Auto CMD23 errors are indicated in bit 04-01.This register is valid only when the **Auto CMD Error** is set.  
 
 `D15`-----`D08`|`D07`|`D06`-`D05`|`D04`|`D03`|`D02`|`D01`|`D00`
@@ -840,7 +840,7 @@ Auto CMD CRC Error|Auto Time out Error|Kinds of error
 1|1|CMD line conflict
 
 ***
-###Capabilities Register (Offset 040h), [HwInit]
+### Capabilities Register (Offset 040h), [HwInit]
 This register provides the Host Driver with information specific to the Host Controller implementation. The Host Controller may implement these values as fixed or loaded from flash memory during power on initialization. Refer to **Software Reset For All** in the _Software Reset_ register for loading from flash memory and completion timing control.
 
 `D63`-----`D56`|`D55`-----`D48`|`D47`-`D46`|`D45`|`D44`|`D43`-----`D40`|`D39`|`D38`|`D37`|`D36`|`D35`|`D34`|`D33`|`D32`|
@@ -1015,7 +1015,7 @@ Not 0|1KHz to 63KHz or 1MHz to 63MHz
 :---:|:---:|
 00 0000b|Get information via another method
 ***
-###ADMA System Address Register (Offset 058h), [RW]
+### ADMA System Address Register (Offset 058h), [RW]
 This register contains the physical Descriptor address used for ADMA data transfer.  
 
 This register holds byte address of executing command of the Descriptor table. 32-bit Address Descriptor uses lower 32-bit of this register. At the start of ADMA, the Host Driver shall set start address of the Descriptor table. The ADMA increments this register address, which points to next line, when every fetching a Descriptor line. When the ADMA Error Interrupt is generated, this register shall hold valid Descriptor address depending on the ADMA state. The Host Driver shall program Descriptor Table on 32-bit boundary and set 32-bit boundary address to this register. ADMA2 ignores lower 2-bit of this register and assumes it to be 00b.  
