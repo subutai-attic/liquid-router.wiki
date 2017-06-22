@@ -13,7 +13,7 @@ Where will be occupied existing 10 pins (5 LVDS) between the Parallella and Liqu
 >1 lvds pair for input data
 >2 lvds pair for TX/RX clock
 
-To improve this simple design we may consider 2 ways: 
+To improve this simple design we may consider ways below: 
 
 1- We may require more LVDS
 
