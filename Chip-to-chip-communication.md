@@ -2,8 +2,8 @@
 We have Parallella and Liquit Router board, so we need to communicate Zynq (on Parallella) and Artix (LR) chips through GPIO's in order to access EMMC cards( which are placed on LR and connected to Artix FPGA) from Parallella side.
 
 ### Implementation
-Now as we see with 10 pins (5 LVDS) we couldn't make expected output/implementation. We can make simple design where we will transfer the signals of 1 eMMC controller (where it will be in SDR mode 4bit data bus and speed maybe just 10MB/s) which may not be needed in future, but this point will help us to see where we can go and how we can improve it.
-
+First step of implementation of SerDes is to design simple one.
+Where will be occupied existing 10 pins (5 LVDS). The simple SerDes will transfer the signals of 1 eMMC controller, where eMMC HC will be in SDR mode 4bit data bus. The Architecture of design like in picture below:
 
 ![selection_034](https://user-images.githubusercontent.com/11937839/27419169-3fb054da-5741-11e7-8225-ebc812ec9b49.png)
 
