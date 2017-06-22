@@ -3,7 +3,7 @@ We have Parallella and Liquit Router board, so we need to communicate Zynq (on P
 
 ### Implementation
 First step of implementation of SerDes is to design simple one.
-Where will be occupied existing 10 pins (5 LVDS). The simple SerDes will transfer the signals of 1 eMMC controller, where eMMC HC will be in SDR mode 4bit data bus. The Architecture of design like in picture below:
+Where will be occupied existing 10 pins (5 LVDS) between the Parallella and Liquid Router. The simple SerDes will transfer the signals of 1 eMMC controller, where eMMC HC will be in SDR mode 4bit data bus. The Architecture of design like in picture below:
 
 ![selection_034](https://user-images.githubusercontent.com/11937839/27419169-3fb054da-5741-11e7-8225-ebc812ec9b49.png)
 
