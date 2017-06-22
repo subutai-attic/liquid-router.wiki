@@ -17,7 +17,9 @@ To improve this simple design we may consider 2 ways:
 
 1- We may require more LVDS
 
-2- We may use some compressing techniques or something like this, this require some research on it (this option not promising effective solution)
+2- We may reduce used pins number, by changing the techniques of transfer. We may remove reset pin, TX & RX clock and we may change the bitslip operations for synchronization.   
+
+3- We may use some compressing techniques or something like this, this require some research on it (this option not promising effective solution)
 
 ### Phases of eMMC HC SerDes:
 1. Test sending 1 eMMC HC's signals in SDR 4 bit mode (between parallella & LR)
