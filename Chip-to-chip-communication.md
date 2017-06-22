@@ -3,6 +3,8 @@ We have Parallella and Liquit Router board, so we need to communicate Zynq (on P
 
 ### Implementation
 Now as we see with 10 pins (5 LVDS) we couldn't make expected output/implementation. We can make simple design where we will transfer the signals of 1 eMMC controller (where it will be in SDR mode 4bit data bus and speed maybe just 10MB/s) which may not be needed in future, but this point will help us to see where we can go and how we can improve it.
+
+file:///home/baktiiar/Pictures/Selection_034.png
 >Multiplexing rate 4:1
 >wires without LVDS: 1 wire SD_CLOCK + 1 wire RESET
 >1 lvds pair for output data
