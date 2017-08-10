@@ -14,7 +14,7 @@ The features are roughly:
 - 4x eMMC5.0 storage devices (up to 256GB with extremely fast bandwidth - to be released very soon)
 - 5 port Layer 2 controlled Gigabit Ethernet Switch
 - Wifi(b/g/n)/BT4.0
-- Raspberry Pi compatible extension conenctor
+- Raspberry Pi compatible extension connector
 - Arduino Uno R3 compatible extension connector   
 - 5x PMOD extension connectors
 
