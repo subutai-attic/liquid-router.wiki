@@ -14,11 +14,11 @@ As a daughter board, it extends the [Parallella](https://www.parallella.org/) op
 The Parallella doesn't have a JTAG interface but we added one to the LR. The Parallella JTAG port which is a P5 connector on LR can be used to program the Parallella. The P17 connector of LR is for the JTAG interface of Artix 7 50T of the Subutai™ Router.
 
 ![](https://i.imgsafe.org/11e0573f1d.png)
-The board is intended to compliment the [Subutai Social Platform](https://subutai.io/). More information about Subutai Social and how it works with the Subutai™ Router can be found [here](https://optimal-dynamics.com/how-it-works-together.html).
+The board is intended to compliment the [Subutai Platform](https://subutai.io/). More information about Subutai and how it works with the Subutai™ Router can be found [here](https://optimal-dynamics.com/how-it-works-together.html).
 
-Besides enhancing the Parallella's capabilities with a radio, and switch interfaces, the Subutai™ Router can act as a network HSM. The high speed storage of the Subutai™ Router is also designed for real-time sensor fusion applications in industry. Meanwhile it is also a hardware accelerated Subutai Social appliance designed to connect the Internet of Things to the P2P cloud.   
+Besides enhancing the Parallella's capabilities with a radio, and switch interfaces, the Subutai™ Router can act as a network HSM. The high speed storage of the Subutai™ Router is also designed for real-time sensor fusion applications in industry. Meanwhile it is also a hardware accelerated Subutai appliance designed to connect the Internet of Things to the P2P cloud.   
 
-The board's Parallella connectivity is based on a high speed LVDS bus architecture between the PL side of Parallella Zynq and the Artix 7 50T of Subutai™ Router. The LVDS communication scheme enables ip core designers to host cores on the Artix7 50T fabric while accessing them from the operating system (Linux) running on the Parallella. The ip core's for the LVDS design can be accessed from the [FPGA repository of Subutai Social](https://github.com/subutai-io/pars/tree/master/FPGA/F2F_comm).
+The board's Parallella connectivity is based on a high speed LVDS bus architecture between the PL side of Parallella Zynq and the Artix 7 50T of Subutai™ Router. The LVDS communication scheme enables ip core designers to host cores on the Artix7 50T fabric while accessing them from the operating system (Linux) running on the Parallella. The ip core's for the LVDS design can be accessed from the [FPGA repository of Subutai](https://github.com/subutai-io/pars/tree/master/FPGA/F2F_comm).
 
 The eMMC 5.0 devices used with the Subutai™ Router are available [here](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G135393548479) from HardKernel. 
 
