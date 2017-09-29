@@ -1,10 +1,10 @@
 The Subutai™ Router 2.0 platform is the successor of the Subutai™ Router 1.0.
 It will be based on Zynq Ultrascale+ MPSOC, and it will not use any som, being itself a SBC.
-The Subutai™ Router 2.0 adds extra add-on features to LR 1.0, as well as it enhances the Ethernet Switch capability of LR 1.0 from Fast Ethernet to Gigabit Ethernet.
+The Subutai™ Router 2.0 adds extra add-on features to SR 1.0, as well as it enhances the Ethernet Switch capability of SR 1.0 from Fast Ethernet to Gigabit Ethernet.
 
-The board adds a Raspberry extension connector connected to its Ultrascale FPGA PL I/Os, it also has an Arduino Uno R3 compatible extension connector which is also connected to PL FPGA I/Os. These 2 connectors, together with the 5 PMOD extension connectors gives user the ability to plug n play the COTS products to his LR 2.0.
+The board adds a Raspberry extension connector connected to its Ultrascale FPGA PL I/Os, it also has an Arduino Uno R3 compatible extension connector which is also connected to PL FPGA I/Os. These 2 connectors, together with the 5 PMOD extension connectors gives user the ability to plug n play the COTS products to his SR 2.0.
 
-With the trading off 8 eMMC connectors out of 12 and having 4 eMMC slots remaining, the LR 2.0 adds the standard add-on capabilities for using the COTS products ranging from wireless ICs, sensors, IMUs, GSM modules, GPS modules etc, or even any custom designed module which has the right pinout to be plugged.
+With the trading off 8 eMMC connectors out of 12 and having 4 eMMC slots remaining, the SR 2.0 adds the standard add-on capabilities for using the COTS products ranging from wireless ICs, sensors, IMUs, GSM modules, GPS modules etc, or even any custom designed module which has the right pinout to be plugged.
 
 The features are roughly:
 
