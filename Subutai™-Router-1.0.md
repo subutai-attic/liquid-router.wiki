@@ -11,7 +11,7 @@ The Subutai™ Router is an Artix 7 50T based device composed of a Layer 2 contr
 As a daughter board, it extends the [Parallella](https://www.parallella.org/) open hardware product. A Parallella board attaches to the Subutai™ Router through 4 backside samtech connectors. The Subutai™ Router effectively turns the Parallella product we all love into an experimentation platform for prototyping cloud routers and IoT gateways. It also removes storage bottlenecks due to the limitations of USB 2 on the Parallella.  
 
 ![](https://i.imgsafe.org/11e0447445.png)
-The Parallella doesn't have a JTAG interface but we added one to the LR. The Parallella JTAG port which is a P5 connector on LR can be used to program the Parallella. The P17 connector of LR is for the JTAG interface of Artix 7 50T of the Subutai™ Router.
+The Parallella doesn't have a JTAG interface but we added one to the SR. The Parallella JTAG port which is a P5 connector on SR can be used to program the Parallella. The P17 connector of SR is for the JTAG interface of Artix 7 50T of the Subutai™ Router.
 
 ![](https://i.imgsafe.org/11e0573f1d.png)
 The board is intended to compliment the [Subutai Platform](https://subutai.io/). More information about Subutai and how it works with the Subutai™ Router can be found [here](https://optimal-dynamics.com/how-it-works-together.html).
@@ -30,7 +30,7 @@ With a TPM added to the board, secure boot will be enabled to host a network HSM
 
 One can use the Artix FPGA to make a real-time hardware accelerated data fusion application for sensors. The WIFI and BT 4.0 interfaces allow the Subutai™ Router to connect to sensors. Additionally each eMMC interface can also serve as a peripheral bus interconnect: like CAN bus to connect the router directly via buses to devices. This is great for automotive and industrial sector use cases. Its high speed storage helps acquire while analyzing the data at faster than line rate speeds. 
 
-The power of Parallella with the LR's fluidity to adapt to any IoT architecture make us very pleased to introduce it to the technology enthusiast community and industrial developers at large. We will keep making more announcement regularly to update the community on our progress.
+The power of Parallella with the SR's fluidity to adapt to any IoT architecture make us very pleased to introduce it to the technology enthusiast community and industrial developers at large. We will keep making more announcement regularly to update the community on our progress.
 
 Sunshine,
 
