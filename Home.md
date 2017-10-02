@@ -5,4 +5,4 @@ The Subutai™ Router is an adaptive Wifi Router, Ethernet Switch and IoT Gatewa
   1. [Subutai™ Router Board](https://github.com/subutai-io/liquid-router/wiki/Liquid-Router-2.0)
   2. [SD/eMMC Host Controller](https://github.com/subutai-io/liquid-router/wiki/AXI-Host-Controller-for-Embedded-Multi-Media-Card)
 
-For more information about this project, please visit: https://optimal-dynamics.com/liquid-router.html
+For more information about this project, please visit: https://optdyn.com/subutai-router.html
