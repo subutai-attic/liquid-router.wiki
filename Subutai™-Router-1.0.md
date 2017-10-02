@@ -1,4 +1,4 @@
-The Subutai™ Router Project is an open hardware project sponsored by [Optimal Dynamics](https://optimal-dynamics.com/liquid-router.html). 
+The Subutai™ Router Project is an open hardware project sponsored by [Optimal Dynamics](https://optdyn.com/subutai-router.html). 
 
 ![](https://optimal-dynamics.com/img/content/1.jpg)
 
